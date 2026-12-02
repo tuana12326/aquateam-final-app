@@ -2,6 +2,7 @@
 
 Canlı site: https://aquateam-final-app.onrender.com/
 GitHub: https://github.com/tuana12326/aquateam-final-app
+> Not: Canlı site Render ücretsiz planında barındırılmaktadır; ilk açılışta veya bekleme sonrasında sayfanın yüklenmesi yaklaşık 30-60 saniye sürebilir.
 
 ## Kurulum
 1. npm install
